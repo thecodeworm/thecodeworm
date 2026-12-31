@@ -1,6 +1,6 @@
 <a href="https://adityachanda.vercel.app/"><img src="assets/header.svg" width="100%" alt="Aditya Chanda. I build tools, apps and models. Sugar Land, Texas."></a>
 
-I'm a 9th grader who likes finding out why things break. I make command-line tools, apps and machine learning projects, and I fix bugs in open source software. **More than 40 of my pull requests** have been [merged into other people's projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athecodeworm+-user%3Athecodeworm&type=pullrequests).
+I'm a 9th grader who likes finding out why things break. I make command-line tools, apps and machine learning projects, and I fix bugs in open source software. **More than 60 of my pull requests** have been [merged into other people's projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athecodeworm+-user%3Athecodeworm&type=pullrequests).
 
 **[See my portfolio](https://adityachanda.vercel.app/)**
 
@@ -68,11 +68,12 @@ Python, NumPy
 | **[grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7905)**, 20k stars | Stopped an upload that was cut off from being reported as complete |
 | **[snapcraft](https://github.com/canonical/snapcraft/pull/6646)**, by Canonical | Made file names clear in linter messages |
 | **[skylos](https://github.com/duriantaco/skylos/pull/1416)** | Fixed a false alarm that called working Django REST code unused |
+| **[c-ares](https://github.com/c-ares/c-ares/pull/1605)** | Replaced a fragile index walk in the DNS type and class name parser with `bsearch()`, and added a test that checks every value |
 | **[sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint/pulls?q=is%3Apr+is%3Amerged+author%3Athecodeworm)** | More than 20 pull requests: new security rules, automatic fixes and fewer false alarms |
 | **[panic-support-website](https://github.com/hasan2733/panic-support-website/pulls?q=is%3Apr+is%3Amerged+author%3Athecodeworm)** | Taught it to notice crisis messages in Bangla, and made chat replies appear as they are written |
 | **[spring-check](https://github.com/Siddardha-CH/spring-check/pulls?q=is%3Apr+is%3Amerged+author%3Athecodeworm)** | New rules, plus JSON and SARIF output |
 
-**Waiting for review:** [scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35840), [Hugging Face diffusers](https://github.com/huggingface/diffusers/pull/15613), [SHAP](https://github.com/shap/shap/pull/5423), [c-ares](https://github.com/c-ares/c-ares/pull/1605), [nsjail](https://github.com/google/nsjail/pull/508), [supabase-js](https://github.com/supabase/supabase-js/pull/3069), [PrestaShop](https://github.com/PrestaShop/PrestaShop/pull/44094) and [more](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Athecodeworm&type=pullrequests).
+**Waiting for review:** [scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35840), [Hugging Face diffusers](https://github.com/huggingface/diffusers/pull/15613), [SHAP](https://github.com/shap/shap/pull/5423), [nsjail](https://github.com/google/nsjail/pull/508), [supabase-js](https://github.com/supabase/supabase-js/pull/3069), [PrestaShop](https://github.com/PrestaShop/PrestaShop/pull/44094) and [more](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Athecodeworm&type=pullrequests).
 
 ## Also
 
